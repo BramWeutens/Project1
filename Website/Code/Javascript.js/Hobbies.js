@@ -8,22 +8,19 @@ const descriptionText = document.querySelector("#description-text");
 const backButton = document.querySelector("#back-button");
 
 
+
 function animateLayout(changeLayout) {
 
-    // FIRST: Record the original positions
     const firstPositions = Array.from(hobbies).map(function(hobby) {
         return hobby.getBoundingClientRect();
     });
 
-    // LAST: Change the layout
     changeLayout();
 
-    // Measure the new positions
     const lastPositions = Array.from(hobbies).map(function(hobby) {
         return hobby.getBoundingClientRect();
     });
 
-    // INVERT + PLAY
     hobbies.forEach(function(hobby, index) {
 
         const first = firstPositions[index];
@@ -32,24 +29,29 @@ function animateLayout(changeLayout) {
         const deltaX = first.left - last.left;
         const deltaY = first.top - last.top;
 
+        const scaleX = first.width / last.width;
+        const scaleY = first.height / last.height;
+
         hobby.animate(
             [
                 {
-                    transform: `translate(${deltaX}px, ${deltaY}px)`
+                    transform: `translate(${deltaX}px, ${deltaY}px)
+                                scale(${scaleX}, ${scaleY})`
                 },
                 {
-                    transform: "translate(0, 0)"
+                    transform: "translate(0, 0) scale(1, 1)"
                 }
             ],
             {
                 duration: 650,
-                easing: "ease-in-out"
+                easing: "cubic-bezier(0.22, 1, 0.36, 1)"
             }
         );
 
     });
 
 }
+
 
 
 hobbies.forEach(function(hobby) {

@@ -81,10 +81,16 @@ li {
     opacity: 1;
 }
 
+.flex-container.active .flex-box:not(.selected){
+    filter: grayscale(100%);
+    opacity: 0.35;
+}
+
 .flex-container.active .flex-box.selected .flex{
     transform: scale(1.15);
     outline: 3px solid #2f5bea;
     outline-offset: 4px;
+    box-shadow: 0 0 20px rgba(47, 91, 234, 0.35);
 }
 
 .flex-box{
@@ -104,8 +110,12 @@ li {
     width: 100%;
 }
 
-.hobby-button:hover .flex{
+.flex-container:not(.active) .hobby-button:hover .flex{
     transform: scale(1.05);
+}
+
+.flex-container.active .flex-box:not(.selected) .hobby-button:hover .flex{
+    transform: scale(1.08);
 }
 
 .hobby-image{
@@ -136,9 +146,7 @@ li {
     border-radius: 50%;
     cursor: pointer;
 
-    transition: transform 0.4s ease,
-                width 0.6s ease,
-                height 0.6s ease;
+    transition: transform 0.4s ease;
 }
 
 
