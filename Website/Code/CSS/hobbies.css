@@ -71,19 +71,16 @@ li {
     display: none;
 }
 
-.flex-container.active .flex-box{
-    filter: grayscale(100%);
-    opacity: 0.4;
-}
-
-.flex-container.active .flex-box.selected{
-    filter: grayscale(0%);
-    opacity: 1;
-}
-
-.flex-container.active .flex-box:not(.selected){
+/*inactive hobbies*/
+.flex-container.active .flex-box:not(.selected) .hobby-image{
     filter: grayscale(100%);
     opacity: 0.35;
+}
+
+/* selected hobbies */
+.flex-container.active .flex-box.selected .hobby-image{
+    filter: grayscale(0%);
+    opacity: 1;
 }
 
 .flex-container.active .flex-box.selected .flex{
@@ -120,6 +117,9 @@ li {
 
 .hobby-image{
     border-radius: 50%;
+    transition: transform 0.4s ease,
+                filter 0.4s ease,
+                opacitty 0.4s ease;
 }
 .hobby-title{
     text-align: center;
