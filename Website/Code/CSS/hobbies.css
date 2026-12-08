@@ -47,32 +47,146 @@ li {
 }
 
 .flex-container{
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
-    justify-content: center;
-    padding: 0 40px;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
 
+.flex-container.active{
+    grid-template-columns: repeat(6, minmax(0,1fr));
+    gap: 15px;
+}
+
+.flex-container.active .flex{
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    aspect-ratio: 1/1;
+}
+
+.flex-container.active .hobby-title{
+    display: none;
+}
+
+.flex-container.active .flex-box{
+    filter: grayscale(100%);
+    opacity: 0.4;
+}
+
+.flex-container.active .flex-box.selected{
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+.flex-container.active .flex-box.selected .flex{
+    transform: scale(1.15);
+    outline: 3px solid #2f5bea;
+    outline-offset: 4px;
 }
 
 .flex-box{
-    flex: 1;
     margin: 0;
     text-align: center;
+
+    transition: filter 0.4s ease,
+                opacity 0.4s ease
+}
+
+.hobby-button{
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    width: 100%;
+}
+
+.hobby-button:hover .flex{
+    transform: scale(1.05);
+}
+
+.hobby-image{
+    border-radius: 50%;
+}
+.hobby-title{
+    text-align: center;
+    margin-top: 15px;
 }
 
 .flex-text{
     width: 80%;
     margin: 0 auto;
+    display: none;
 }
 
 .flex{
-    width: 80%;
-    margin: 0 auto;
-    margin-top: 50px;
-    aspect-ratio: 1/1;
+    width: 180px;
+    height: 180px;
+    max-width: 100%;
+
     object-fit: cover;
     object-position: center;
-    display: block;
-    border-radius: 50%;
 
+    display: block;
+    margin: 0 auto;
+
+    border-radius: 50%;
+    cursor: pointer;
+
+    transition: transform 0.4s ease,
+                width 0.6s ease,
+                height 0.6s ease;
+}
+
+
+.hobby-description{
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+    animation: fadeIn 0.5s ease;
+}
+
+.hobby-description[hidden]{
+    display: none;
+}
+
+.hobby-description h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hobby-description p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+#back-button{
+   margin-top: 30px;
+    padding: 12px 24px;
+    background: transparent;
+    border: 1px solid #2f5bea;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer; 
+}
+
+#back-button:hover{
+    background: #2f5bea;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
 }

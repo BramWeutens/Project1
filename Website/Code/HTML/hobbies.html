@@ -28,38 +28,68 @@
 
 
     <div class="flex-container">
-        <div class="flex-box">
-            <img src="../../Foto materiaal/1_1.jpg" alt="" class="flex">
-            <h3>Photography</h3>
+        <div class="flex-box" data-hobby="photography">
+            <button class="hobby-button" type="button">
+                <img src="../../Foto materiaal/1_1.jpg" alt="Photography" class="flex hobby-image">
+                <h3 class="hobby-title">Photography</h3>        
+            </button>                      
             <p class="flex-text">Mijn eerste passie, het vast leggen van mooie herrinneringen maar ook mensen en gevoel van wow geven met juist die ene foto die voor zoveel mensen andere gevoelens, gedachten, emoties, etc kan opbrengen. Het vastleggen van</p>
         </div>
 
-        <div class="flex-box">
-            <img src="../../Foto materiaal/Dungeons & Dragons.jpg" alt="" class="flex">
-            <h3>Boardgames</h3>
+        <div class="flex-box" data-hobby="Boardgames">
+            <button class="hobby-button" type="button">
+                <img src="../../Foto materiaal/WhatsApp Image 2026-12-07 at 19.56.26.jpeg" alt="Boardgames" class="flex hobby-image">
+                <h3 class="hobby-title">Boardgames</h3>
+            </button>
             <p class="flex-text">Boardgames zijn voor mij een belangrijk onderdeel in mijn leven want het verbind mij met mijn vrienden. Is voor mij ook een belangrijk sociaal aspect want dit zijn de momenten waar je elkaar het beste leer kennen, de manier waarop mensen spelen verteld veel over het karakter</p>
+
         </div>
 
-        <div class="flex-box">
-            <img src="../../Foto materiaal/Dungeons & Dragons.jpg" alt="" class="flex">
-            <h3>Hiking</h3>
+        <div class="flex-box" data-hobby="Hiking">
+            <button class="hobby-button" type="button">
+                <img src="../../Foto materiaal/Mullerthal.jpg" alt="Hiking" class="flex hobby-image">
+                <h3 class="hobby-title">Hiking</h3>
+            </button>
             <p class="flex-text">Ik wandel graag door de natuur en geniet van al de schoonheid rondom ons, iets wat we in deze digitale wereld nog al eens durven vergeten. Het geeft mij rust en inpiratie</p>
+
         </div>
 
-        <div class="flex-box">
-            <img src="../../Foto materiaal/Kickboxen.png" alt="" class="flex">
-            <h3>Kickboxing</h3>
+        <div class="flex-box" data-hobby="Kickboxing">
+            <button class="hobby-button" type="button">
+                <img src="../../Foto materiaal/Kickboxen.png" alt="Kickboxing" class="flex hobby-image">
+                <h3 class="hobby-title">Kickboxing</h3>
+            </button>
             <p class="flex-text">Mijn eerste sport naar een beter leven, heeft me geleerd dat opgeven je nergens brengt en dat doorzetten ontdanks dat het soms onmoggelijk voelt wel de beste resultaten geeft</p>
+
         </div>
         
-        <div class="flex-box">
-            <img src="../../Foto materiaal/Klimzaal.jpg" alt="" class="flex">
-            <h3>Boulder & lead</h3>
+        <div class="flex-box" data-hobby="Boulder">
+            <button class="hobby-button" type="button">
+                <img src="../../Foto materiaal/Klimzaal.jpg" alt="Boulder" class="flex hobby-image">
+                <h3 class="hobby-title">Boulder & lead</h3>
+            </button>
             <p class="flex-text">Dit is een nieuw avontuur voor mij, een hobby die nog maar pas in mijn leven is gekomen en voor mij het overwinnen van mijn angsten goed representeerd, angst voor te vallen (falen) en het daarbijhorende niet kunnen loslaten, op deze manier hoop ik deze angsten te snappen en te overwinnnen</p>
+            
+        </div>
+        <div class="flex-box" data-hobby="Cooking">
+            <button class="hobby-button" type="button">
+               <img src="../../Foto materiaal/WhatsApp Image 2026-12-07 at 19.56.38.jpeg" alt="Cooking" class="flex hobby-image">
+               <h3 class="hobby-title">Cooking</h3>
+            </button>
+            <p class="flex-text">Dit is een nieuw avontuur voor mij, een hobby die nog maar pas in mijn leven is gekomen en voor mij het overwinnen van mijn angsten goed representeerd, angst voor te vallen (falen) en het daarbijhorende niet kunnen loslaten, op deze manier hoop ik deze angsten te snappen en te overwinnnen</p>           
         </div>
 
         
 
     </div>
+    <section class="hobby-description" id="hobby-description" hidden>
+        <h2 id="description-title"></h2>
+        <p id="description-text"></p>
+
+        <button id="back-button" type="button">
+            ← Terug naar alle hobby's
+        </button>
+    </section>
+    <script src="../Javascript.js/Hobbies.js"></script>
 </body>
 </html>
