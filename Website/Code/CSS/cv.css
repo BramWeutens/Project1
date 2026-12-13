@@ -1,166 +1,309 @@
 body{
-    margin: 0; padding: 2rem 1rem;
+    margin: 0;
+    padding:0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #0C1012;
+    background-color: #1F2A22;
     color: #fff;
+    background-image: url(../../Foto\ materiaal/paul-pastourmatzis-KT3WlrL_bsg-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-blend-mode: multiply;
 }
 
-.about{
-    font-size: 35px;
-    font-weight: bold;
-    margin-left: 100px;
-    padding-bottom: 20px;
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 40px;
+}
+
+.logo{
+    margin-left: 30px;
+}
+
+.header p{
+    font-weight: normal;
+    font-size: 15px;
+    margin: 0;
+    margin-left: 30px;
     color: #fff;
 
 }
 
 .navigatie{
-    font-weight: 500;
-    list-style-type: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    list-style: none;
     margin: 0;
-    margin-top: -65px;
-    margin-right: 35px;
-    padding: 0;
-    overflow: hidden;
-    display:flex;
-    flex-direction: row;
-    justify-content: flex-end;
+    padding: 8px 15px;
     }
 
-.navigatie li {
-    float: none;
-}
+
 
 .navigatie a {
-  text-decoration: none;
-  color: #fff;
-}
-
-a:hover{
-  color: #2f5bea;
-}
-
-.navigatie li {
-    float: right;
-    padding: 14px 16px;
-    text-align: center;
+    display: block;
+    padding: 12px 14px;
     text-decoration: none;
-}
-
-.main{
-    margin: 0 auto;
-    margin-top: 100px;
-    margin-left: 150px;
     color: #fff;
 }
 
-.main details{
-    padding: 16px 0;
+a:hover{
+  color: #812A22;
 }
 
-
-
-.main summary{
-    list-style: none;
-}
-
-.main summary:hover{
-    color: #2f5bea;
-
-}
-.main details[open] summary{
-    color: #2f5bea;
-    text-decoration: underline;
-    text-underline-offset: 10px;
-}
-
-
-
-.main ul{
+.list {
+    float: right;
+    text-align: center;
+    text-decoration: none;
     font-weight: bold;
 }
 
-.main li{
-    margin: 0;
-    margin-bottom: 5px;
-    list-style: none;
-    text-align: left;
+
+.main{
+    flex: 1;
+    width: 100%;
+    max-width: 1000px;
+    margin: 70px auto;
+    padding: 0 25px;
+}
+
+.cv-container{
+    background-color: #242b28;
+    border: 1px solid #38423c;
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+    padding: 20px 25px;
 }
 
 .title{
-    font-size: 2em;
+    font-size: 24px;
+    font-weight: bold;
+    list-style: none;
+    cursor: pointer;
+
+    margin: 10px;
+}
+
+.title:hover{
+    color: #812A22;
+}
+
+.cv-container[open]{
+    border-color: #812A22;
+}
+
+.cv-container ul{
+    padding-left: 25px;
+    margin-top: 25px;
+}
+
+.cv-container li{
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.timeline{
+    list-style: none;
+    border-left: 2px solid #38423c;
+    margin-left: 15px;
+    padding-left: 25px;
+}
+
+.timeline li{
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.timeline li::before{
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+
+    background-color: #38423c;
+    border-radius: 50%;
+
+    left: -32px;
+    top: 5px;
+}
+
+.year{
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.timeline li p{
+    color: white;
+    font-size: 17px;
+
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+.timeline li:last-child{
+    margin-bottom: 0;
+}
+
+.timeline .job-role{
+    color: #aaa;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 2px;
 }
 
 .grid-skills{
     display: grid;
-    grid-template-columns: auto auto auto;
-    padding: 10px;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+.skill{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding: 15px;
+    margin: 0;
+
+    background-color: #303632;
+    border-radius: 8px;
+    border-left: 4px solid var(--skill-color);
+
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.skill:hover{
+    transform: translateY(-4px);
+    background-color: #3a453e;
+}
+
+.skill-name{
+    color: var(--skill-color);
+    font-size: 17px;
     font-weight: bold;
 }
 
-.grid-skills li{
-    margin: 20px;
+.skill-level{
+    font-size: 14px;
+    color: #bbb;
 }
 
-.Illustrator{
-    color: #FF9A00;
-}
-.Illustrator span{
-    color: white;
+
+.Illustrator {
+    --skill-color: #FF9A00;
 }
 
-.Photoshop{
-    color: 	#31A8FF ;
-}
-.Photoshop span{
-    color: white;
+.Photoshop {
+    --skill-color: #31A8FF;
 }
 
-.Zbrush{
-    color: #ffb200;
-}
-.Zbrush span{
-    color: white;
+.Zbrush {
+    --skill-color: #FFB200;
 }
 
-.DS{
-    color: #39A5CC;
-}
-.DS span{
-    color: white;
+.DS {
+    --skill-color: #39A5CC;
 }
 
-.Html{
-    color: #ff5c00;
-}
-.Html span{
-    color: white;
+.Html {
+    --skill-color: #FF5C00;
 }
 
-.Css{
-    color: #9D00FF;
-}
-.Css span{
-    color: white;
+.Css {
+    --skill-color: #9D75FF;
 }
 
-.Javascript{
-    color: #f7df1e;
-}
-.Javascript span{
-    color: white;
+.Javascript {
+    --skill-color: #F7DF1E;
 }
 
-.C{
-    color: #9179e4;
-}
-.C span{
-    color: white;
+.C {
+    --skill-color: #A58DEB;
 }
 
-.SQL{
-    color: #0f80cc;
+.SQL {
+    --skill-color: #5BAEEA;
 }
-.SQL span{
-    color: white;
+
+
+.cv-container .talen{
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+.talen li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #303632;
+    border-radius: 8px;
+
+    padding: 15px 20px;
+    margin-bottom: 12px;
+}
+
+.talen-level{
+    background-color: #405447;
+    color: #c6e0cb;
+
+    padding: 5px 12px;
+    border-radius: 20px;
+
+    font-size: 14px;
+}
+
+.cv-container .hobbies{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+.hobbies li{
+    background-color: #303632;
+    color: #dce8df;
+
+    border: 1px solid #526b59;
+    border-radius: 25px;
+
+    padding: 10px 18px;
+    margin: 0;
+}
+
+.hobbies-link{
+    display: block;
+    width: fit-content;
+
+    margin-top: 20px;
+    margin-left: auto;
+
+    color: #a5c5ad;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hobbies-link:hover{
+    color: #812A22;
+    text-decoration: underline;
 }

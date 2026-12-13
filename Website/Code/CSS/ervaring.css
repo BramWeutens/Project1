@@ -1,0 +1,143 @@
+body{
+    margin: 0; padding:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1F2A22;
+    color: #fff;
+    background-image: url(../../Foto\ materiaal/paul-pastourmatzis-KT3WlrL_bsg-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-blend-mode: multiply;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 40px;
+}
+
+.logo{
+    margin-left: 30px;
+}
+
+.header p{
+    font-weight: normal;
+    font-size: 15px;
+    margin: 0;
+    margin-left: 30px;
+    color: #fff;
+
+}
+
+.navigatie{
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    list-style: none;
+    margin: 0;
+    padding: 8px 15px;
+    }
+
+
+
+.navigatie a {
+    display: block;
+    padding: 12px 14px;
+    text-decoration: none;
+    color: #fff;
+}
+
+a:hover{
+  color: #812A22;
+}
+
+.navigatie .list {
+    float: right;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+.ervaring-container{
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 0 25px;
+}
+
+.ervaring-container h1{
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.verhaal-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.verhaal-titel{
+    background-color: #1F2A22;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.verhaal-titel h2{
+    margin-top: 0;
+    font-size: 26px;
+}
+
+.verhaal-titel p{
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.ervaring-section h2{
+    margin-top: 35px;
+    margin-bottom: 5px;
+
+}
+
+.tabel-container{
+    overflow-x: auto;
+}
+
+.ervaring-tabel{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ervaring-tabel caption{
+    text-align: left;
+    padding: 10px 0;
+    color: #cccccc92;
+    font-weight: bold;
+}
+
+.ervaring-tabel th, .ervaring-tabel td{
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #1a1a1b;
+}
+
+.ervaring-tabel th{
+    background-color: #1F2A22;
+}
+
+.ervaring-tabel tbody tr:hover{
+    background-color: #77A182;
+}
+
+

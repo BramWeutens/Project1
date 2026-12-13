@@ -1,0 +1,210 @@
+body{
+    margin: 0; padding:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1F2A22;
+    color: #fff;
+    background-image: url(../../Foto\ materiaal/paul-pastourmatzis-KT3WlrL_bsg-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 40px;
+
+    background-color: rgba(31, 42, 34);
+}
+
+.header p{
+    font-weight: normal;
+    font-size: 15px;
+    margin: 0;
+    margin-left: 30px;
+    color: #fff;
+}
+
+.about{
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+    margin-left: 30px;
+    color: #fff;
+
+}
+
+.navigatie{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    list-style: none;
+    margin: 0;
+    padding: 8px 15px;
+    }
+
+.navigatie li {
+    float: none;
+    padding: 0;
+}
+
+.navigatie a {
+    display: block;
+    padding: 12px 14px;
+    text-decoration: none;
+    color: #fff;
+}
+
+a:hover{
+  color: #812A22;
+}
+
+.list {
+    float: right;
+    padding: 14px 16px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+.home{
+    min-height: 80vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.home-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+    position: relative;
+}
+
+.polaroid{
+    display: block;
+    width: 350px;
+    height: 350px;
+    cursor: pointer;
+    
+    box-sizing: border-box;
+
+    transform: translateX(0);
+    transition: all 0.6s ease;
+    
+}
+
+.polaroid-toggle{
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.polaroid-toggle:checked + .home-content .polaroid{
+    background-color: #fff;
+    padding: 15px; 
+
+    height: 450px;
+
+    transform: translateX(-480px) rotate(-5deg);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+
+.polaroid-image{
+    width: 100%;
+    height: 350px;
+
+    object-fit: cover;
+    border-radius: 50%;
+
+    transition: border-radius 0.6s ease;
+}
+
+.polaroid-toggle:checked + .home-content .polaroid-image{
+    border-radius: 0;
+}
+ 
+.home-intro{
+    position: absolute;
+    left: 40%;
+    width: 35%;
+
+    top: 75%;
+    transform: translateY(-50%);
+
+    opacity: 0;
+    visibility: hidden;
+
+    
+    transition: opacity 0.6s ease;
+}
+
+.polaroid-toggle:checked + .home-content .home-intro{
+    opacity: 1;
+    visibility: visible;
+    transition-delay: 0.3s;
+}
+
+.home-intro h2{
+    font-size: 35px;
+    color: #fff;
+}
+.home-intro p{
+    font-size: 15px;
+    line-height: 1.8;
+    color: #fff;
+}
+
+.home-intro a{
+    text-decoration: none;
+    color: #80AD8C;
+    font-weight: bolder;
+    font-style: italic;
+}
+.home-intro a:hover{
+    color: #812A22;
+}
+
+.polaroid-text{
+    display: none;
+}
+
+.polaroid-toggle:checked + .home-content .polaroid-text{
+    display: block;
+    color: #333;
+    text-align: center;
+    font-style: italic;
+    padding-top: 15px;
+}
+
+
+.gallery-intro{
+    margin-top: 30px;
+    text-align: center;
+    font-style: italic;
+    font-size: 20px;
+    color: #fff;
+    transition: opacity 0.4s ease;
+}
+
+.polaroid-toggle:checked ~ .gallery-intro {
+    opacity: 0;
+    visibility: hidden;
+}

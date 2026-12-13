@@ -4,24 +4,166 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
-    <link rel="stylesheet" href="Cv.html">
-    <link rel="stylesheet" href="ervaring.html">
-    <link rel="stylesheet" href="hobbies.html">
-    <link rel="stylesheet" href="index.html">
-    <link rel="stylesheet" href="Start.html">
     <link rel="stylesheet" href="../CSS/contact.css">
+    <link rel="stylesheet" href="../CSS/footer.css">
 </head>
 <body>
-     <H1 class="about">
-        About me
-    </H1>
-    <ul class="navigatie">
-      <a href="index.html"><li>Home</li></a>
-        <a href="Start.html"><li>Start</li></a>
-        <a href="Cv.html"><li>CV</li></a>
-        <a href="ervaring.html"><li>Ervaringen</li></a>
-        <a href="hobbies.html"><li>Hobbies</li></a>
-        <a href="contact.html"><li>Contact</li></a>
-    </ul>
+     <header class="header">
+        <h1 class="logo">
+            Curated Design
+            <p>
+           Contact
+            </p>
+        </h1>
+        
+            <nav class="hoofdnavigatie">
+            <ul class="navigatie">
+                <li class="list"><a href="index.html">Home</a></li>
+                <li class="list"><a href="aboutMe.html">About Me</a></li>
+                <li class="list"><a href="cv.html">CV</a></li>
+                <li class="list"><a href="ervaring.html">Ervaringen</a></li>
+                <li class="list"><a href="hobbies.html">Hobbies</a></li>
+                <li class="list"><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <main class="form-layout">
+
+            <!-- left side -->
+
+        <aside class="contact-info">
+                <img src="../../Foto materiaal/paul-pastourmatzis-KT3WlrL_bsg-unsplash.jpg" alt="Natuur" class="contact-image">
+            
+            
+            
+        </aside>
+
+
+            <!-- Right side -->
+        <section class="contact-container">
+            <section class="contact-text">
+                <h2>
+                    Contacteer mij
+                </h2>
+                <p>
+                    Heeft u nog vragen of wilt u verder contact opnemen ?<br>
+                    Vul dan het onderstaande formulier in.
+                </p>
+            </section>
+        <form class="contact-form" action="">
+            <label  for="naam">Naam</label>
+            <input  type="text"
+                    id="naam"
+                    name="naam"
+                    placeholder="Volledige naam"
+                    required>
+
+            <label  for="bedrijf">Bedrijf</label>
+            <input  type="text"
+                    id="bedrijf"
+                    name="bedrijf"
+                    placeholder="Naam bedrijf"
+                    >
+
+            <label  for="email">E-mail</label>
+            <input  type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Jouw E-mailadress"
+                    required>
+            
+            <label  for="onderwerp">Onderwerp</label>
+            <input  type="text"
+                    id="onderwerp"
+                    name="onderwerp"
+                    placeholder="Onderwerp van u bericht">
+            
+            <label  for="bericht">Bericht</label>
+            <textarea   name="bericht" 
+                        id="bericht"
+                        rows="5"
+                        placeholder="Schrijf u bericht hier...">
+            </textarea>
+
+            <button type="submit">Versturen</button>
+        </form>
+
+
+        <div class="social-link">
+            <a href="https://www.instagram.com/bram_weutens/" >
+                <span class="insta-logo socials"></span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/bram-weutens-004989163/" >
+                <span class="linkIn-logo socials"></span>
+            </a>
+            <a href="https://github.com/BramWeutens">
+                <span class="git-logo socials"></span>
+            </a>
+        </div>
+        
+        </section>
+    </main>
+
+
+    <footer class="footer">
+
+  <div class="footer-main">
+    <!-- Brand & socials -->
+    <div class="footer-brand">
+
+      <h2>Curated Design</h2>
+      <p>Een persoonlijk portfolio over, Design, Technologie & creativiteit</p>
+
+      <div class="social-links">
+        <a href="https://www.instagram.com/bram_weutens/" >
+                  <span class="insta-logo socials"></span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/bram-weutens-004989163/" >
+                  <span class="linkIn-logo socials"></span>
+              </a>
+              <a href="https://github.com/BramWeutens">
+                  <span class="git-logo socials"></span>
+              </a>
+      </div>
+    </div>
+
+    <!-- Website nav -->
+     <nav class="footer-column" aria-label="Footernavigatie">
+
+      <h3>Explore</h3>
+
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">About Me</a>
+        <a href="Cv.html">CV</a>
+        <a href="ervaring.html">Ervaringen</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="contact.html">Contact</a>      
+
+     </nav>
+
+     <!-- Extra's -->
+      <div class="footer-column">
+        <h3>Meer</h3>
+
+        <a href="contact.html">Neem contact op</a>
+        <a href="Cv.html">Mijn Cv</a>
+        <a href="hobbies.html">Mijn interesses</a>
+      </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      &copy;2026 Curated Design.
+      Alle rechten voorbehouden
+    </p>
+    <a href="contact.html">Contact</a>
+
+  </div>
+  
+</footer>
+
 </body>
 </html>

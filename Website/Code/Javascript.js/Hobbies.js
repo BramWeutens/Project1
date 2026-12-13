@@ -9,18 +9,39 @@ const backButton = document.querySelector("#back-button");
 
 
 
+
 function animateLayout(changeLayout) {
 
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    // Cancel previous animations
+    hobbies.forEach(function(hobby) {
+        hobby.getAnimations().forEach(function(animation) {
+            animation.cancel();
+        });
+    });
+
+    // FIRST: Measure original positions
     const firstPositions = Array.from(hobbies).map(function(hobby) {
         return hobby.getBoundingClientRect();
     });
 
+    // LAST: Apply the new layout
     changeLayout();
 
+    // Skip animations when reduced motion is preferred
+    if (reducedMotion) {
+        return;
+    }
+
+    // Measure new positions
     const lastPositions = Array.from(hobbies).map(function(hobby) {
         return hobby.getBoundingClientRect();
     });
 
+    // INVERT + PLAY
     hobbies.forEach(function(hobby, index) {
 
         const first = firstPositions[index];
@@ -29,17 +50,17 @@ function animateLayout(changeLayout) {
         const deltaX = first.left - last.left;
         const deltaY = first.top - last.top;
 
-        const scaleX = first.width / last.width;
-        const scaleY = first.height / last.height;
+        if (deltaX === 0 && deltaY === 0) {
+            return;
+        }
 
         hobby.animate(
             [
                 {
-                    transform: `translate(${deltaX}px, ${deltaY}px)
-                                scale(${scaleX}, ${scaleY})`
+                    transform: `translate(${deltaX}px, ${deltaY}px)`
                 },
                 {
-                    transform: "translate(0, 0) scale(1, 1)"
+                    transform: "translate(0, 0)"
                 }
             ],
             {
@@ -51,6 +72,7 @@ function animateLayout(changeLayout) {
     });
 
 }
+
 
 
 
@@ -101,7 +123,12 @@ backButton.addEventListener("click", function() {
         container.classList.remove("active");
 
         hobbies.forEach(function(hobby) {
+
             hobby.classList.remove("selected");
+
+                const button = hobby.querySelector(".hobby-button");
+                button.setAttribute("aria-expanded", "false");
+
         });
 
     });
