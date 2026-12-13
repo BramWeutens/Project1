@@ -27,10 +27,12 @@ body{
     margin-left: 30px;
 }
 
+
 .header p{
     font-weight: normal;
     font-size: 15px;
     margin: 0;
+    margin-top: -15px;
     margin-left: 30px;
     color: #fff;
 

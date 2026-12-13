@@ -166,8 +166,11 @@ body:has(.flex-container.active) .gallery-intro{
                 opacitty 0.4s ease;
 }
 .hobby-title{
+    display: block;
     text-align: center;
     margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
 }
 
 .flex-text{

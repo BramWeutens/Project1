@@ -41,6 +41,9 @@ body{
     margin: 0;
     color: #fff;
 }
+.naam p{
+  margin-top: -15px;
+}
 
 .navigatie{
     display: flex;
